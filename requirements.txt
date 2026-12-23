@@ -1,0 +1,6 @@
+# Pipeline
+pyspark==3.5.1
+psycopg2-binary==2.9.9
+pandas==2.2.2
+pyarrow==16.1.0
+requests==2.32.3
